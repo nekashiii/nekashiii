@@ -4,38 +4,38 @@
 <hr>
 
 <div align="center">
-  <img src="https://vercel.app" width="350" height="150" alt="github stats" />
+  <img src="https://ghstats.dev" height="150" alt="github stats" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://vercel.app" width="350" height="150" alt="top languages" />
+  <img src="https://ghstats.dev" height="150" alt="top languages" />
 </div>
 
 <hr>
 
 <div align="center">
-  <img src="https://jsdelivr.net" height="40" alt="javascript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript" />
   <img width="15"/>
-  <img src="https://jsdelivr.net" height="40" alt="html5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5" />
   <img width="15"/>
-  <img src="https://jsdelivr.net" height="40" alt="css3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3" />
   <img width="15"/>
-  <img src="https://jsdelivr.net" height="40" alt="python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python" />
   <img width="15"/>
-  <img src="https://jsdelivr.net" height="40" alt="mysql" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql" />
 </div>
 
 <br>
 
 <div align="center">
-  <a href="https://instagram.com" target="_blank">
-    <img src="https://shields.io" height="35" alt="instagram" />
+  <a href="https://www.instagram.com/forwhatlucas_?igsh=YTE4YzVsZnRiNXY%3D&utm_source=qr" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="35" alt="instagram" />
   </a>
   &nbsp;
-  <a href="https://google.com" target="_blank">
-    <img src="https://shields.io" height="35" alt="gmail" />
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=lucashenriquexyz2@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="gmail" />
   </a>
   &nbsp;
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" height="35" alt="linkedin" />
+  <a href="https://br.linkedin.com/in/lucas-henrique-a087972a4" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="35" alt="linkedin" />
   </a>
 </div>
 
@@ -43,9 +43,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com">
-    <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com">
-    <img alt="pacman contribution graph" src="https://githubusercontent.com" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekashiii/nekashiii/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nekashiii/nekashiii/output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/nekashiii/nekashiii/output/pacman-contribution-graph.svg" />
   </picture>
 </div>
 
